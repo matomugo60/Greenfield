@@ -22,3 +22,5 @@ Push the folder to GitHub, then Settings, Pages, deploy from `main` and `/ (root
 - Three.js and GSAP load from the cdnjs CDN.
 - Programme and news images are crops of the six supplied photos; leadership portraits are initials placeholders. Replace them with licensed photos using the same filenames (see the kit's image guide).
 - Dates, fees and policies are sample content until verified.
+   
+   
