@@ -1,0 +1,25 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Grace Wanjiku",
+      "role": "Parent",
+      "quote": "Greenfield has provided a supportive environment where my child is encouraged to discover and develop their talents.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "David Kamau",
+      "role": "Parent",
+      "quote": "The communication between teachers and parents makes us feel involved in our children's education.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Mary Njeri",
+      "role": "Parent",
+      "quote": "I appreciate the balance between academic learning, creativity and extracurricular activities.",
+      "rating": 5
+    }
+  ]
+}

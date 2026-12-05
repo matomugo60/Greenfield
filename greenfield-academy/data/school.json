@@ -1,0 +1,32 @@
+{
+  "school": {
+    "name": "Greenfield International Academy",
+    "shortName": "GIA",
+    "motto": "Inspiring minds. Building futures.",
+    "location": "Ruiru, Kiambu County, Kenya",
+    "founded": 2012,
+    "students": 680,
+    "teachers": 48,
+    "staff": 16,
+    "email": "info@greenfieldacademy.example",
+    "phone": "+254700123456",
+    "curriculum": "Competency Based Curriculum",
+    "vision": "To nurture confident, responsible and innovative learners who positively transform society.",
+    "mission": "To provide inclusive, holistic and quality education through innovative teaching and lifelong learning.",
+    "values": [
+      "Integrity",
+      "Excellence",
+      "Innovation",
+      "Respect",
+      "Responsibility",
+      "Inclusivity"
+    ],
+    "socials": {
+      "facebook": "https://facebook.com/",
+      "instagram": "https://instagram.com/",
+      "youtube": "https://youtube.com/"
+    },
+    "officeHours": "Monday-Friday, 7:30 AM-4:30 PM",
+    "address": "Ruiru, Kiambu County, Kenya"
+  }
+}

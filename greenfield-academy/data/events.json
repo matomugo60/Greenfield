@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Annual Science Exhibition",
+      "date": "2026-12-15",
+      "time": "09:00 AM",
+      "venue": "School Main Hall",
+      "category": "Academic",
+      "description": "Learners showcase science, innovation and technology projects."
+    },
+    {
+      "id": 2,
+      "title": "End of Term Celebrations",
+      "date": "2026-12-18",
+      "time": "10:00 AM",
+      "venue": "School Grounds",
+      "category": "School Life",
+      "description": "A celebration of learner achievements and school community."
+    },
+    {
+      "id": 3,
+      "title": "New Academic Year Orientation",
+      "date": "2027-01-08",
+      "time": "08:30 AM",
+      "venue": "School Auditorium",
+      "category": "Admissions",
+      "description": "An introduction for new learners and their parents."
+    },
+    {
+      "id": 4,
+      "title": "Inter-House Sports Day",
+      "date": "2027-02-12",
+      "time": "08:00 AM",
+      "venue": "School Sports Field",
+      "category": "Sports",
+      "description": "A day of athletics, teamwork and friendly competition."
+    }
+  ]
+}

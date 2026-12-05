@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "question": "When does the school admit new learners?",
+      "answer": "Admission enquiries are accepted throughout the year, subject to available spaces."
+    },
+    {
+      "question": "Does the school offer transportation?",
+      "answer": "School transportation arrangements can be discussed with the admissions office."
+    },
+    {
+      "question": "Can parents arrange a school visit?",
+      "answer": "Yes. Parents can contact the admissions office to arrange a guided school tour."
+    },
+    {
+      "question": "What curriculum does the school follow?",
+      "answer": "The fictional academy follows a Competency Based Curriculum model."
+    },
+    {
+      "question": "How can I apply?",
+      "answer": "Complete the online enquiry form or contact the admissions office for application guidance."
+    }
+  ]
+}

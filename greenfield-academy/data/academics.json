@@ -1,0 +1,135 @@
+{
+  "programmes": [
+    {
+      "id": 1,
+      "name": "Early Years",
+      "ageRange": "3-5 years",
+      "description": "A nurturing environment where young learners discover the world through guided play and exploration.",
+      "learningObjectives": [
+        "Build early communication skills",
+        "Develop number awareness",
+        "Explore the environment",
+        "Build coordination and confidence"
+      ],
+      "activities": [
+        "Guided play",
+        "Storytelling",
+        "Creative arts",
+        "Outdoor exploration"
+      ],
+      "subjects": [
+        "Language Activities",
+        "Mathematical Activities",
+        "Environmental Activities",
+        "Creative Activities",
+        "Psychomotor Activities"
+      ],
+      "image": "assets/images/early-years.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Lower Primary",
+      "ageRange": "6-8 years",
+      "description": "Building strong foundations in literacy, numeracy, creativity and social development.",
+      "learningObjectives": [
+        "Strengthen reading and writing",
+        "Build numeracy foundations",
+        "Practise collaboration",
+        "Express ideas creatively"
+      ],
+      "activities": [
+        "Reading circles",
+        "Number games",
+        "Art projects",
+        "Group discovery"
+      ],
+      "subjects": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Environmental Activities",
+        "Creative Arts"
+      ],
+      "image": "assets/images/lower-primary.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Upper Primary",
+      "ageRange": "9-11 years",
+      "description": "Developing independent thinking, practical skills and academic confidence.",
+      "learningObjectives": [
+        "Apply concepts to practical problems",
+        "Develop research skills",
+        "Build independent learning habits",
+        "Communicate clearly"
+      ],
+      "activities": [
+        "Science projects",
+        "Reading challenges",
+        "Team presentations",
+        "Sports and clubs"
+      ],
+      "subjects": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "image": "assets/images/upper-primary.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Junior School",
+      "ageRange": "12-14 years",
+      "description": "Preparing learners for more specialised learning through discovery, collaboration and practical experiences.",
+      "learningObjectives": [
+        "Explore subject interests",
+        "Apply design thinking",
+        "Develop digital literacy",
+        "Strengthen critical thinking"
+      ],
+      "activities": [
+        "STEM challenges",
+        "Debate",
+        "Coding club",
+        "Community projects"
+      ],
+      "subjects": [
+        "Mathematics",
+        "English",
+        "Integrated Science",
+        "Social Studies",
+        "Pre-Technical Studies",
+        "Business Studies",
+        "Creative Arts"
+      ],
+      "image": "assets/images/junior-school.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Senior School",
+      "ageRange": "15-17 years",
+      "description": "Supporting learners as they develop career interests, advanced competencies and personal responsibility.",
+      "learningObjectives": [
+        "Build pathway-specific competencies",
+        "Explore career interests",
+        "Develop leadership",
+        "Prepare for further study and work"
+      ],
+      "activities": [
+        "Pathway projects",
+        "Career guidance",
+        "Leadership programmes",
+        "Research presentations"
+      ],
+      "subjects": [
+        "STEM Pathway",
+        "Social Sciences Pathway",
+        "Arts and Sports Science Pathway"
+      ],
+      "image": "assets/images/senior-school.jpg"
+    }
+  ]
+}

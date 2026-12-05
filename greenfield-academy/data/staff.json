@@ -1,0 +1,28 @@
+{
+  "staff": [
+    {
+      "id": 1,
+      "name": "Dr. Elizabeth Mwangi",
+      "position": "School Principal",
+      "department": "Administration",
+      "bio": "An experienced education leader passionate about learner-centred education and institutional excellence.",
+      "image": "assets/images/leadership/principal.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Peter Kamau",
+      "position": "Deputy Principal",
+      "department": "Academic Affairs",
+      "bio": "Committed to academic quality, teacher development and effective curriculum implementation.",
+      "image": "assets/images/leadership/deputy.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Sarah Wanjiru",
+      "position": "Head of Student Affairs",
+      "department": "Student Development",
+      "bio": "Focused on learner wellbeing, leadership, discipline and extracurricular development.",
+      "image": "assets/images/leadership/student-affairs.jpg"
+    }
+  ]
+}

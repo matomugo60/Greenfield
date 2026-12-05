@@ -1,0 +1,44 @@
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "Greenfield Students Excel at Regional Science Fair",
+      "category": "Achievements",
+      "date": "2026-11-20",
+      "author": "Communications Office",
+      "image": "assets/images/news/science-fair.jpg",
+      "excerpt": "Our learners showcased creativity and innovation through outstanding science projects.",
+      "content": "Greenfield learners participated in the annual regional science fair, presenting projects focused on sustainability, technology and community development."
+    },
+    {
+      "id": 2,
+      "title": "Annual Cultural Day Celebrations",
+      "category": "School Life",
+      "date": "2026-10-15",
+      "author": "School Administration",
+      "image": "assets/images/news/cultural-day.jpg",
+      "excerpt": "A celebration of diversity, creativity and Kenyan cultural heritage.",
+      "content": "The school community came together for performances, exhibitions and cultural learning activities."
+    },
+    {
+      "id": 3,
+      "title": "New Digital Learning Centre Opens",
+      "category": "Announcements",
+      "date": "2026-09-08",
+      "author": "ICT Department",
+      "image": "assets/images/news/digital-centre.jpg",
+      "excerpt": "Learners now have access to an expanded digital learning environment.",
+      "content": "The new centre supports digital literacy, research, collaboration and technology-based learning."
+    },
+    {
+      "id": 4,
+      "title": "Greenfield Wins Inter-School Football Tournament",
+      "category": "Sports",
+      "date": "2026-08-22",
+      "author": "Sports Department",
+      "image": "assets/images/news/football.jpg",
+      "excerpt": "Our school team celebrates an excellent sporting achievement.",
+      "content": "Learners demonstrated teamwork, discipline and sportsmanship throughout the tournament."
+    }
+  ]
+}
